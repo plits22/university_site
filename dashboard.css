@@ -1,0 +1,150 @@
+/* body */
+body {
+margin: 0;
+background: #e9f3fb; 
+font-family: Arial, sans-serif;
+color: #1f1f1f;
+}
+
+.layout {
+display: flex;
+min-height: 100vh;
+}
+
+/* sidebar */
+.sidebar {
+width: 220px;
+background: #ffffff;
+border-right: 1px solid #d6e2ec;
+padding: 20px;
+}
+
+.sidebar h5 {
+margin-bottom: 20px;
+color: #2a4d6a; 
+font-weight: 600;
+}
+
+.nav-link {
+display: block;
+padding: 10px;
+margin-bottom: 6px;
+color: #1f1f1f;
+text-decoration: none;
+border-radius: 4px;
+border: 1px solid transparent;
+transition: 0.2s ease;
+}
+
+.nav-link:hover {
+background: #f2f7fb;
+ border-color: #c7d7e4;
+}
+
+.active-link {
+background: #cfe4f5;
+color: #1f1f1f !important;
+border-color: #bcd8ee;
+}
+
+.logout {
+color: #b33a3a;
+}
+
+/* main */
+.main {
+flex: 1;
+padding: 30px;
+}
+
+.header {
+display: flex;
+justify-content: space-between;
+ margin-bottom: 25px;
+}
+
+.badge {
+background: #2a4d6a;
+color: #fff;
+ padding: 6px 12px;
+ border-radius: 4px;
+}
+
+/* plasio */
+.plasio {
+background: #ffffff;
+padding: 25px;
+border-radius: 6px;
+border: 1px solid #d6e2ec;
+}
+
+/* forma */
+select,
+input[type="file"],
+input[type="number"],
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+width: 100%;
+padding: 10px;
+margin-bottom: 12px;
+border: 1px solid #c7d7e4;
+border-radius: 4px;
+background: #ffffff;
+}
+
+button {
+padding: 10px 18px;
+background: #2a4d6a;
+color: #fff;
+ border: none;
+ border-radius: 4px;
+ cursor: pointer;
+}
+
+button:hover {
+background: #1f3a52;
+}
+
+/* table */
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 15px;
+}
+
+table td,
+table th {
+padding: 10px;
+border-bottom: 1px solid #d6e2ec;
+}
+
+/* grade box*/
+.grade-box {
+ display: flex;
+gap: 10px;
+ align-items: center;
+}
+
+.grade-input {
+width: 70px;
+}
+
+.grade-btn {
+background: #3c7d4e;
+}
+
+.grade-btn:hover {
+background: #2f623d;
+}
+
+/* submission row*/
+.submission-row {
+border: 1px solid #d6e2ec;
+padding: 12px;
+border-radius: 6px;
+ margin-bottom: 10px;
+ display: flex;
+justify-content: space-between;
+background: #ffffff;
+}

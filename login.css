@@ -1,0 +1,81 @@
+/* kurio meros*/
+body {
+ background: #e9f3fb; 
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+ margin: 0;
+ font-family: "Inter", Arial, sans-serif;
+ color: #1f1f1f;
+}
+
+/* login plaisio*/
+.login-plasio {
+ width: 380px;
+ background: #ffffff;
+ padding: 30px;
+border-radius: 6px;
+ border: 1px solid #d6e2ec; 
+}
+
+/* Title */
+.login-card h3 {
+ text-align: center;
+ margin-bottom: 25px;
+ color: #2a4d6a; 
+font-weight: 600;
+}
+
+/* Labels */
+label {
+font-weight: 600;
+ margin-bottom: 5px;
+ display: block;
+  color: #1f1f1f;
+}
+
+/* Inputs */
+input {
+ width: 100%;
+ padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+  border: 1px solid #c7d7e4;
+ background: #ffffff;
+}
+
+/* Button */
+button {
+ width: 100%;
+ padding: 12px;
+ background: #2a4d6a; 
+ color: white;
+ border: none;
+ border-radius: 4px;
+ cursor: pointer;
+ font-size: 16px;
+}
+
+button:hover {
+ background: #1f3a52;
+}
+
+
+
+/* Bottom text */
+.bottom-text {
+ text-align: center;
+ margin-top: 15px;
+ color: #4a4a4a;
+}
+
+/* Links */
+a {
+color: #2a4d6a;
+text-decoration: none;
+}
+
+a:hover {
+text-decoration: underline;
+}
